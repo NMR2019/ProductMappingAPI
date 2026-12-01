@@ -1,0 +1,6 @@
+{
+  "ProductMapping.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\Admin\\Desktop\\AB_POS_Solution\\ProductMappingApi\\src\\ProductMapping.Api",
+  "ProductMapping.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\Admin\\Desktop\\AB_POS_Solution\\ProductMappingApi\\src\\ProductMapping.Application",
+  "ProductMapping.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\Admin\\Desktop\\AB_POS_Solution\\ProductMappingApi\\src\\ProductMapping.Domain",
+  "ProductMapping.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\Admin\\Desktop\\AB_POS_Solution\\ProductMappingApi\\src\\ProductMapping.Infrastructure"
+}

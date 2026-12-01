@@ -1,0 +1,46 @@
+
+@baseUrl = http://localhost:5021
+
+### 1. Crear un mapeo
+POST {{baseUrl}}/api/v1/product-mappings
+Content-Type: application/json
+
+{
+  "storeId": "STORE-2",
+  "provider": "UberEats",
+  "externalItemId": "UE-NEW-001",
+  "posProductId": "P-100"
+}
+
+### 2. Consultar un mapeo por ID
+GET {{baseUrl}}/api/v1/product-mappings/3
+
+### 3. Consultar mapeos con paginación
+GET {{baseUrl}}/api/v1/product-mappings?storeId=STORE-1&provider=UberEats&page=1&pageSize=20
+
+### 4. Resolver productos de una orden
+POST {{baseUrl}}/api/v1/product-mappings/resolve
+Content-Type: application/json
+
+{
+  "storeId": "STORE-1",
+  "provider": "UberEats",
+  "externalItemIds": [
+    "UE-OLD-9",
+    "UE-NOT-MAPPED-001"
+  ]
+}
+
+### 5. Actualizar un mapeo
+PUT {{baseUrl}}/api/v1/product-mappings/1
+Content-Type: application/json
+
+{
+  "storeId": "STORE-1",
+  "provider": "DoorDash",
+  "externalItemId": "DD-UPDATED-001",
+  "posProductId": "P-100"
+}
+
+### 6. Eliminar un mapeo
+DELETE {{baseUrl}}/api/v1/product-mappings/1
